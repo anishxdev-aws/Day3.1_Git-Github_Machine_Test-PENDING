@@ -1,0 +1,14 @@
+3. Why does git clone create a new local folder and configure the remote named origin?
+Answer:
+
+When we execute the git clone command, Git automatically performs two important operations.
+
+1. Creates a new local folder
+- Git creates a new folder using the repository name.
+- Downloads all project files, including README.md.
+- Copies the Git commit history and repository information.
+- Creates a .git hidden directory to track project changes.
+2. Configures the remote named origin
+- Git automatically connects the local repository to the original GitHub repository.
+- It assigns the default remote name origin.
+- We use origin to communicate with GitHub.
